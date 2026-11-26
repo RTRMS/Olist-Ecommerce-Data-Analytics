@@ -148,7 +148,9 @@ This project demonstrates how multiple data analytics tools can be combined to t
 By using Excel, Python, MySQL, and Power BI, the project covers important stages of the data analytics lifecycle, including data exploration, data quality assessment, exploratory analysis, SQL querying, business intelligence, and dashboard reporting.
 
 The findings can help stakeholders understand sales performance, customer distribution, product demand, payment preferences, and delivery efficiency.
+## Power BI Dashboard
 
+![Olist E-Commerce Dashboard](Olist_Dashboard.png)
 ---
 
 **Project Domain:** E-Commerce Analytics  
